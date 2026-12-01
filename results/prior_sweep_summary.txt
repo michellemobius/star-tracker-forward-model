@@ -1,0 +1,14 @@
+Prior-accuracy sweep (B = 0.1), medians over trials that returned an estimate
+========================================================================
+
+sigma = 0.2 deg: prior median rot MSE = 3.789e-02
+  forward  rot med=4.605e-04  fails=0/50  rot worse than its prior=1/50
+  centroid rot med=6.299e-02  fails=22/50  rot worse than its prior=16/28
+
+sigma = 1.0 deg: prior median rot MSE = 9.642e-01
+  forward  rot med=4.823e-04  fails=0/50  rot worse than its prior=0/50
+  centroid rot med=6.887e-02  fails=42/50  rot worse than its prior=0/8
+
+sigma = 2.0 deg: prior median rot MSE = 3.655e+00
+  forward  rot med=6.156e-04  fails=0/50  rot worse than its prior=0/50
+  centroid rot med=7.081e-02  fails=45/50  rot worse than its prior=1/5

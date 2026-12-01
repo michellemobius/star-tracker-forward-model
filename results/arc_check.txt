@@ -1,0 +1,12 @@
+Brightness sweep: sampled max arc-to-chord deviation = 0.1402 px
+Omega sweep |w|=0.01 rad/s: sampled max deviation = 0.0030 px
+Omega sweep |w|=0.02 rad/s: sampled max deviation = 0.0109 px
+Omega sweep |w|=0.05 rad/s: sampled max deviation = 0.0621 px
+Omega sweep |w|=0.10 rad/s: sampled max deviation = 0.2717 px
+Omega sweep |w|=0.15 rad/s: sampled max deviation = 0.6234 px
+Omega sweep |w|=0.20 rad/s: sampled max deviation = 0.9519 px
+Centroid measured/true streak length, B=1.0: median = 1.002
+Centroid measured/true streak length, B=0.5: median = 0.652
+Centroid median rotation MSE at B=1.0, |w|=0.05: 3.08e-05 deg^2
+Centroid median rotation MSE at B=1.0, |w|=0.10: 1.31e-04 deg^2
+Centroid median rotation MSE at B=1.0, |w|=0.20: 6.14e-04 deg^2

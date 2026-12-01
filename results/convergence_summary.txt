@@ -1,0 +1,3 @@
+Phase 1: 273 evaluations, Chamfer 1.704 px -> 0.735 px
+Phase 2: 245 evaluations, normalized loss 1.576e+00 -> 1.524e+00, matched streaks = 50
+Final rotation MSE = 2.935e-06 deg^2, angular velocity MSE = 2.056e-09 (rad/s)^2, time = 0.74 s

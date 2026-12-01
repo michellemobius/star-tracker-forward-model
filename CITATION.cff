@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Replication code: Star Tracker Attitude Determination at High Angular Rates and Low Photon Flux"
+authors:
+  - family-names: Mobius
+    given-names: Michelle
+    affiliation: Cornell University
+  - family-names: Peck
+    given-names: Mason
+    affiliation: Cornell University
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Star Tracker Attitude Determination at High Angular Rates and Low Photon Flux"
+  authors:
+    - family-names: Mobius
+      given-names: Michelle
+    - family-names: Peck
+      given-names: Mason
+  conference:
+    name: "AIAA SciTech 2027 Forum"
+  year: 2027

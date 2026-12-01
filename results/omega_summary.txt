@@ -1,0 +1,26 @@
+Angular-rate sweep (B = 0.1), medians over successful trials
+========================================================================
+
+|w| = 0.01 rad/s: mean lit pixels = 22.5
+  forward  rot med=1.736e-03  omg med=3.653e-06  time mean=0.3491s  fails=0/30  not-converged=2
+  centroid rot med=nan  omg med=nan  time mean=0.0068s  fails=30/30  not-converged=0
+
+|w| = 0.02 rad/s: mean lit pixels = 39.5
+  forward  rot med=1.041e-03  omg med=2.444e-06  time mean=0.3913s  fails=0/30  not-converged=4
+  centroid rot med=6.538e-03  omg med=3.558e-05  time mean=0.0076s  fails=23/30  not-converged=0
+
+|w| = 0.05 rad/s: mean lit pixels = 93.8
+  forward  rot med=7.393e-04  omg med=2.475e-06  time mean=0.3751s  fails=0/30  not-converged=4
+  centroid rot med=8.868e-02  omg med=4.256e-04  time mean=0.0083s  fails=6/30  not-converged=0
+
+|w| = 0.10 rad/s: mean lit pixels = 179.3
+  forward  rot med=1.156e-03  omg med=3.222e-06  time mean=0.3977s  fails=0/30  not-converged=1
+  centroid rot med=4.559e-01  omg med=2.465e-03  time mean=0.0097s  fails=0/30  not-converged=0
+
+|w| = 0.15 rad/s: mean lit pixels = 249.7
+  forward  rot med=1.215e-03  omg med=7.659e-06  time mean=0.4820s  fails=0/30  not-converged=4
+  centroid rot med=1.173e+00  omg med=5.844e-03  time mean=0.0103s  fails=0/30  not-converged=0
+
+|w| = 0.20 rad/s: mean lit pixels = 319.9
+  forward  rot med=2.760e-03  omg med=2.040e-05  time mean=0.4456s  fails=0/30  not-converged=3
+  centroid rot med=2.019e+00  omg med=1.056e-02  time mean=0.0110s  fails=2/30  not-converged=0

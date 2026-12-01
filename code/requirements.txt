@@ -1,0 +1,7 @@
+# Versions used to produce the published results (Python 3.14.6, Windows 11).
+# Accuracy results are deterministic with these versions; other recent versions
+# should give the same conclusions but may differ in the last digits.
+numpy==2.5.1
+scipy==1.18.1
+matplotlib==3.11.1
+opencv-python-headless==5.0.0.93

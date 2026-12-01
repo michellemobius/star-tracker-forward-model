@@ -1,0 +1,45 @@
+Brightness Sweep - Monte Carlo Summary (medians over successful trials)
+========================================================================
+Prior (initial guess) error: rot MSE=4.000e-02 deg^2, omg MSE=1.800e-05 (rad/s)^2
+
+Brightness 100%: mean lit pixels = 846.9
+  forward  rot med=7.616e-06  omg med=2.405e-08  time mean=1.0347s  fails=0/50  rot>prior=0  omg>prior=1
+           rot mean=9.409e-04  rot p90=2.481e-05  rot mid med=2.910e-06  angle med=0.0048 deg  angle mid med=0.0030 deg
+           phase1-only=0  phase1-not-converged=4  phase2-not-converged=8
+  centroid rot med=3.190e-05  omg med=1.629e-07  time mean=0.0183s  fails=0/50  rot>prior=0  omg>prior=0
+           rot mean=1.182e-04  rot p90=3.582e-04  rot mid med=2.271e-05  angle med=0.0098 deg  angle mid med=0.0083 deg
+
+Brightness 50%: mean lit pixels = 422.6
+  forward  rot med=3.500e-05  omg med=1.147e-07  time mean=0.9654s  fails=0/50  rot>prior=0  omg>prior=0
+           rot mean=7.998e-05  rot p90=1.941e-04  rot mid med=1.144e-05  angle med=0.0103 deg  angle mid med=0.0059 deg
+           phase1-only=0  phase1-not-converged=6  phase2-not-converged=3
+  centroid rot med=1.638e-02  omg med=1.002e-04  time mean=0.0170s  fails=0/50  rot>prior=5  omg>prior=48
+           rot mean=2.128e-02  rot p90=3.797e-02  rot mid med=3.403e-04  angle med=0.2225 deg  angle mid med=0.0319 deg
+
+Brightness 20%: mean lit pixels = 170.5
+  forward  rot med=1.847e-04  omg med=4.612e-07  time mean=0.5542s  fails=0/50  rot>prior=0  omg>prior=0
+           rot mean=5.361e-04  rot p90=1.226e-03  rot mid med=7.689e-05  angle med=0.0235 deg  angle mid med=0.0151 deg
+           phase1-only=0  phase1-not-converged=6  phase2-not-converged=2
+  centroid rot med=6.827e-02  omg med=3.652e-04  time mean=0.0101s  fails=0/50  rot>prior=33  omg>prior=50
+           rot mean=7.741e-02  rot p90=1.564e-01  rot mid med=3.001e-03  angle med=0.4528 deg  angle mid med=0.0948 deg
+
+Brightness 10%: mean lit pixels = 85.9
+  forward  rot med=4.893e-04  omg med=1.617e-06  time mean=0.3934s  fails=0/50  rot>prior=0  omg>prior=2
+           rot mean=1.289e-03  rot p90=3.817e-03  rot mid med=2.631e-04  angle med=0.0385 deg  angle mid med=0.0282 deg
+           phase1-only=0  phase1-not-converged=2  phase2-not-converged=2
+  centroid rot med=6.187e-02  omg med=4.777e-04  time mean=0.0081s  fails=23/50  rot>prior=18  omg>prior=26
+           rot mean=9.475e-02  rot p90=1.696e-01  rot mid med=8.522e-03  angle med=0.4310 deg  angle mid med=0.1596 deg
+
+Brightness 5%: mean lit pixels = 42.2
+  forward  rot med=1.668e-03  omg med=2.703e-06  time mean=0.3606s  fails=0/50  rot>prior=0  omg>prior=9
+           rot mean=3.627e-03  rot p90=1.148e-02  rot mid med=5.100e-04  angle med=0.0708 deg  angle mid med=0.0392 deg
+           phase1-only=0  phase1-not-converged=3  phase2-not-converged=1
+  centroid rot med=1.540e-02  omg med=4.226e-04  time mean=0.0075s  fails=47/50  rot>prior=1  omg>prior=2
+           rot mean=5.718e-02  rot p90=1.277e-01  rot mid med=2.470e-02  angle med=0.2138 deg  angle mid med=0.2719 deg
+
+Brightness 2%: mean lit pixels = 17.4
+  forward  rot med=1.237e-02  omg med=1.829e-05  time mean=0.3647s  fails=0/50  rot>prior=9  omg>prior=25
+           rot mean=1.339e-01  rot p90=7.721e-02  rot mid med=2.918e-03  angle med=0.1925 deg  angle mid med=0.0936 deg
+           phase1-only=1  phase1-not-converged=2  phase2-not-converged=1
+  centroid rot med=nan  omg med=nan  time mean=0.0068s  fails=50/50  rot>prior=0  omg>prior=0
+           rot mean=nan  rot p90=nan  rot mid med=nan  angle med=nan deg  angle mid med=nan deg
